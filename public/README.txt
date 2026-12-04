@@ -1,0 +1,1 @@
+Add official LCM brand assets here when available. Current packaging is an original 3D concept.
